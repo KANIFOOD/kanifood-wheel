@@ -1,2 +1,2 @@
-# kanifood-wheel
+# Kanifood-wheel
 Vòng quay may mắn Kani Food
